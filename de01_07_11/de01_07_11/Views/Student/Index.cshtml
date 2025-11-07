@@ -1,0 +1,62 @@
+﻿@{
+    ViewData["Title"] = "Create Student";
+    Layout = "~/Views/Shared/MyLayout.cshtml";
+}
+@section Scripts{
+    <script>
+        var table =document.querySelector("table");
+        table.onclick = function onTabClick(){
+            table.style = "background-color: yellow;"
+        }
+    </script>
+}
+@model IEnumerable<Student>
+<a asp-action="Create" class="btn btn-primary">Create Student</a>
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Student Id</th>
+            <th>Full Name</th>
+            <th>Date of Birth</th>
+            <th>Branch</th>
+            <th>Sex</th>
+            <th>Regular</th>
+            <th>Address</th>
+            <th>Email</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var student in Model)
+        {
+            <tr>
+                <td>@student.Id</td>
+                <td>@student.Name</td>
+                <td>@student.DateOfBirth.ToShortDateString()</td>
+                @{
+                    string str = "";
+                    switch (student.Branch)
+                    {
+                        case Branch.IT:
+                            str = "Information Technology";
+                            break;
+                        case Branch.BE:
+                            str = "Building Engineering";
+                            break;
+                        case Branch.CE:
+                            str = "Computer Engineering";
+                            break;
+                        case Branch.EE:
+                            str = "Electrical Engineering";
+                            break;
+                    }
+                }
+                <td>@str</td>
+                <td>@(student.Gender == Gender.Male ? "Male" : "Female")</td>
+                <td>@(student.IsRegular ? "Regular" : "Inregular")</td>
+                <td>@student.Address</td>
+                <td>@student.Email</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
