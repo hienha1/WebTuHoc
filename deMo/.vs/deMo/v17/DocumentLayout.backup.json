@@ -1,0 +1,283 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\WebTuHoc\\deMo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0D149701-F821-4798-B220-2F1D44606483}|deMo\\deMo.csproj|d:\\webtuhoc\\demo\\demo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D149701-F821-4798-B220-2F1D44606483}|deMo\\deMo.csproj|solutionrelative:demo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D149701-F821-4798-B220-2F1D44606483}|deMo\\deMo.csproj|d:\\webtuhoc\\demo\\demo\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D149701-F821-4798-B220-2F1D44606483}|deMo\\deMo.csproj|solutionrelative:demo\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D149701-F821-4798-B220-2F1D44606483}|deMo\\deMo.csproj|d:\\webtuhoc\\demo\\demo\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D149701-F821-4798-B220-2F1D44606483}|deMo\\deMo.csproj|solutionrelative:demo\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D149701-F821-4798-B220-2F1D44606483}|deMo\\deMo.csproj|d:\\webtuhoc\\demo\\demo\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D149701-F821-4798-B220-2F1D44606483}|deMo\\deMo.csproj|solutionrelative:demo\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D149701-F821-4798-B220-2F1D44606483}|deMo\\deMo.csproj|d:\\webtuhoc\\demo\\demo\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D149701-F821-4798-B220-2F1D44606483}|deMo\\deMo.csproj|solutionrelative:demo\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D149701-F821-4798-B220-2F1D44606483}|deMo\\deMo.csproj|d:\\webtuhoc\\demo\\demo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0D149701-F821-4798-B220-2F1D44606483}|deMo\\deMo.csproj|solutionrelative:demo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D149701-F821-4798-B220-2F1D44606483}|deMo\\deMo.csproj|d:\\webtuhoc\\demo\\demo\\models\\hienha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D149701-F821-4798-B220-2F1D44606483}|deMo\\deMo.csproj|solutionrelative:demo\\models\\hienha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D149701-F821-4798-B220-2F1D44606483}|deMo\\deMo.csproj|d:\\webtuhoc\\demo\\demo\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D149701-F821-4798-B220-2F1D44606483}|deMo\\deMo.csproj|solutionrelative:demo\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D149701-F821-4798-B220-2F1D44606483}|deMo\\deMo.csproj|d:\\webtuhoc\\demo\\demo\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D149701-F821-4798-B220-2F1D44606483}|deMo\\deMo.csproj|solutionrelative:demo\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D149701-F821-4798-B220-2F1D44606483}|deMo\\deMo.csproj|d:\\webtuhoc\\demo\\demo\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D149701-F821-4798-B220-2F1D44606483}|deMo\\deMo.csproj|solutionrelative:demo\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D149701-F821-4798-B220-2F1D44606483}|deMo\\deMo.csproj|d:\\webtuhoc\\demo\\demo\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D149701-F821-4798-B220-2F1D44606483}|deMo\\deMo.csproj|solutionrelative:demo\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D149701-F821-4798-B220-2F1D44606483}|deMo\\deMo.csproj|d:\\webtuhoc\\demo\\demo\\migrations\\hienhamodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D149701-F821-4798-B220-2F1D44606483}|deMo\\deMo.csproj|solutionrelative:demo\\migrations\\hienhamodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D149701-F821-4798-B220-2F1D44606483}|deMo\\deMo.csproj|d:\\webtuhoc\\demo\\demo\\demo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0D149701-F821-4798-B220-2F1D44606483}|deMo\\deMo.csproj|solutionrelative:demo\\demo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D149701-F821-4798-B220-2F1D44606483}|deMo\\deMo.csproj|d:\\webtuhoc\\demo\\demo\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{0D149701-F821-4798-B220-2F1D44606483}|deMo\\deMo.csproj|solutionrelative:demo\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D149701-F821-4798-B220-2F1D44606483}|deMo\\deMo.csproj|d:\\webtuhoc\\demo\\demo\\migrations\\20251023184231_v1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D149701-F821-4798-B220-2F1D44606483}|deMo\\deMo.csproj|solutionrelative:demo\\migrations\\20251023184231_v1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D149701-F821-4798-B220-2F1D44606483}|deMo\\deMo.csproj|d:\\webtuhoc\\demo\\demo\\migrations\\20251023190850_v2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D149701-F821-4798-B220-2F1D44606483}|deMo\\deMo.csproj|solutionrelative:demo\\migrations\\20251023190850_v2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\WebTuHoc\\deMo\\deMo\\Program.cs",
+              "RelativeDocumentMoniker": "deMo\\Program.cs",
+              "ToolTip": "D:\\WebTuHoc\\deMo\\deMo\\Program.cs",
+              "RelativeToolTip": "deMo\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T18:23:41.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\WebTuHoc\\deMo\\deMo\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "deMo\\Models\\Customer.cs",
+              "ToolTip": "D:\\WebTuHoc\\deMo\\deMo\\Models\\Customer.cs",
+              "RelativeToolTip": "deMo\\Models\\Customer.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T18:54:30.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\WebTuHoc\\deMo\\deMo\\Views\\Products\\Create.cshtml",
+              "RelativeDocumentMoniker": "deMo\\Views\\Products\\Create.cshtml",
+              "ToolTip": "D:\\WebTuHoc\\deMo\\deMo\\Views\\Products\\Create.cshtml",
+              "RelativeToolTip": "deMo\\Views\\Products\\Create.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAcwBkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T19:05:49.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\WebTuHoc\\deMo\\deMo\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "deMo\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\WebTuHoc\\deMo\\deMo\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "deMo\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T19:02:45.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "category.cs",
+              "DocumentMoniker": "D:\\WebTuHoc\\deMo\\deMo\\Models\\category.cs",
+              "RelativeDocumentMoniker": "deMo\\Models\\category.cs",
+              "ToolTip": "D:\\WebTuHoc\\deMo\\deMo\\Models\\category.cs",
+              "RelativeToolTip": "deMo\\Models\\category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T18:08:03.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\WebTuHoc\\deMo\\deMo\\appsettings.json",
+              "RelativeDocumentMoniker": "deMo\\appsettings.json",
+              "ToolTip": "D:\\WebTuHoc\\deMo\\deMo\\appsettings.json",
+              "RelativeToolTip": "deMo\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-23T18:18:06.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HienHa.cs",
+              "DocumentMoniker": "D:\\WebTuHoc\\deMo\\deMo\\Models\\HienHa.cs",
+              "RelativeDocumentMoniker": "deMo\\Models\\HienHa.cs",
+              "ToolTip": "D:\\WebTuHoc\\deMo\\deMo\\Models\\HienHa.cs",
+              "RelativeToolTip": "deMo\\Models\\HienHa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T18:26:46.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\WebTuHoc\\deMo\\deMo\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "deMo\\Models\\Product.cs",
+              "ToolTip": "D:\\WebTuHoc\\deMo\\deMo\\Models\\Product.cs",
+              "RelativeToolTip": "deMo\\Models\\Product.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T18:13:43.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\WebTuHoc\\deMo\\deMo\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "deMo\\Views\\Products\\Index.cshtml",
+              "ToolTip": "D:\\WebTuHoc\\deMo\\deMo\\Views\\Products\\Index.cshtml",
+              "RelativeToolTip": "deMo\\Views\\Products\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T19:41:50.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\WebTuHoc\\deMo\\deMo\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "deMo\\Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\WebTuHoc\\deMo\\deMo\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "deMo\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAkwEAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T19:02:17.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\WebTuHoc\\deMo\\deMo\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "deMo\\Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\WebTuHoc\\deMo\\deMo\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "deMo\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T19:29:29.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HienHaModelSnapshot.cs",
+              "DocumentMoniker": "D:\\WebTuHoc\\deMo\\deMo\\Migrations\\HienHaModelSnapshot.cs",
+              "RelativeDocumentMoniker": "deMo\\Migrations\\HienHaModelSnapshot.cs",
+              "ToolTip": "D:\\WebTuHoc\\deMo\\deMo\\Migrations\\HienHaModelSnapshot.cs",
+              "RelativeToolTip": "deMo\\Migrations\\HienHaModelSnapshot.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T19:26:12.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20251023190850_V2.cs",
+              "DocumentMoniker": "D:\\WebTuHoc\\deMo\\deMo\\Migrations\\20251023190850_V2.cs",
+              "RelativeDocumentMoniker": "deMo\\Migrations\\20251023190850_V2.cs",
+              "ToolTip": "D:\\WebTuHoc\\deMo\\deMo\\Migrations\\20251023190850_V2.cs",
+              "RelativeToolTip": "deMo\\Migrations\\20251023190850_V2.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAIwBEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T19:08:50.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "deMo.csproj",
+              "DocumentMoniker": "D:\\WebTuHoc\\deMo\\deMo\\deMo.csproj",
+              "RelativeDocumentMoniker": "deMo\\deMo.csproj",
+              "ToolTip": "D:\\WebTuHoc\\deMo\\deMo\\deMo.csproj",
+              "RelativeToolTip": "deMo\\deMo.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-23T19:13:45.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "D:\\WebTuHoc\\deMo\\deMo\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "deMo\\ScaffoldingReadMe.txt",
+              "ToolTip": "D:\\WebTuHoc\\deMo\\deMo\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "deMo\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-10-23T19:16:12.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20251023184231_V1.cs",
+              "DocumentMoniker": "D:\\WebTuHoc\\deMo\\deMo\\Migrations\\20251023184231_V1.cs",
+              "RelativeDocumentMoniker": "deMo\\Migrations\\20251023184231_V1.cs",
+              "ToolTip": "D:\\WebTuHoc\\deMo\\deMo\\Migrations\\20251023184231_V1.cs",
+              "RelativeToolTip": "deMo\\Migrations\\20251023184231_V1.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAgwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T18:42:32.212Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@model webDoiTen.Models.student
+@{
+}
+<form asp-controller="Student" asp-action="postStudent" method="post">
+    <div>
+        <label asp-for="Id"></label>
+        <input asp-for="Id"/>
+    </div>
+    <div>
+        <label asp-for="Name"></label>
+        <input asp-for="Name" />
+    </div>
+    <div>
+        <label asp-for="Email"></label>
+        <input asp-for="Email" />
+    </div>
+    <div>
+        <label asp-for="password"></label>
+        <input asp-for="password" />
+    </div>
+    <div>
+        <button type="submit">Post Student</button>
+    </div>
+</form>

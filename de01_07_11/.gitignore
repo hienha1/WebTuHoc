@@ -1,0 +1,56 @@
+### Visual Studio
+.vs/
+*.user
+*.suo
+
+### Build results
+bin/
+obj/
+out/
+build/
+
+### ASP.NET Core specific
+wwwroot/lib/
+wwwroot/node_modules/
+node_modules/
+libman.json
+libman/
+bundleconfig.json
+
+### Logs
+*.log
+
+### IIS
+appsettings.Development.json
+appsettings.Local.json
+
+### Resharper / Rider
+_ReSharper*/
+*.DotSettings.user
+
+### NPM / Yarn
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+### Temporary files
+*.tmp
+*.temp
+
+### Publish output
+*.pubxml
+*.pubxml.user
+
+### Visual Studio Code
+.vscode/
+
+### Others
+*.db
+*.sqlite
+*.sqlite3
+*.pdb
+*.cache
+*.DS_Store
+
+# Do NOT ignore appsettings.json – only ignore env-specific ones!
+!appsettings.json

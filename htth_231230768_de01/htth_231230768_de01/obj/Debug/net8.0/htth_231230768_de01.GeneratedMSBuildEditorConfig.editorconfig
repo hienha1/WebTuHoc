@@ -1,0 +1,61 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = htth_231230768_de01
+build_property.RootNamespace = htth_231230768_de01
+build_property.ProjectDir = D:\WebTuHoc\htth_231230768_de01\htth_231230768_de01\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = D:\WebTuHoc\htth_231230768_de01\htth_231230768_de01
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[D:/WebTuHoc/htth_231230768_de01/htth_231230768_de01/HtthViews/HtthHome/HtthContact.cshtml]
+build_metadata.AdditionalFiles.TargetPath = SHR0aFZpZXdzXEh0dGhIb21lXEh0dGhDb250YWN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/WebTuHoc/htth_231230768_de01/htth_231230768_de01/HtthViews/HtthHome/HtthIndex.cshtml]
+build_metadata.AdditionalFiles.TargetPath = SHR0aFZpZXdzXEh0dGhIb21lXEh0dGhJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/WebTuHoc/htth_231230768_de01/htth_231230768_de01/HtthViews/HtthHome/HtthPrivacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = SHR0aFZpZXdzXEh0dGhIb21lXEh0dGhQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/WebTuHoc/htth_231230768_de01/htth_231230768_de01/HtthViews/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = SHR0aFZpZXdzXFNoYXJlZFxFcnJvci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/WebTuHoc/htth_231230768_de01/htth_231230768_de01/HtthViews/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = SHR0aFZpZXdzXFNoYXJlZFxfVmFsaWRhdGlvblNjcmlwdHNQYXJ0aWFsLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/WebTuHoc/htth_231230768_de01/htth_231230768_de01/HtthViews/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = SHR0aFZpZXdzXF9WaWV3SW1wb3J0cy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/WebTuHoc/htth_231230768_de01/htth_231230768_de01/HtthViews/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = SHR0aFZpZXdzXF9WaWV3U3RhcnQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/WebTuHoc/htth_231230768_de01/htth_231230768_de01/HtthViews/Shared/_htthLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = SHR0aFZpZXdzXFNoYXJlZFxfaHR0aExheW91dC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = b-r6oc56pbln

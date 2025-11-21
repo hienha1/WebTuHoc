@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\WebTuHoc\\de02_07_11\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3BE7C0AD-B821-4417-8556-796CDF1B0DDA}|de02_07_11\\de02_07_11.csproj|d:\\webtuhoc\\de02_07_11\\de02_07_11\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{3BE7C0AD-B821-4417-8556-796CDF1B0DDA}|de02_07_11\\de02_07_11.csproj|solutionrelative:de02_07_11\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BE7C0AD-B821-4417-8556-796CDF1B0DDA}|de02_07_11\\de02_07_11.csproj|d:\\webtuhoc\\de02_07_11\\de02_07_11\\views\\shared\\mylayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3BE7C0AD-B821-4417-8556-796CDF1B0DDA}|de02_07_11\\de02_07_11.csproj|solutionrelative:de02_07_11\\views\\shared\\mylayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BE7C0AD-B821-4417-8556-796CDF1B0DDA}|de02_07_11\\de02_07_11.csproj|d:\\webtuhoc\\de02_07_11\\de02_07_11\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3BE7C0AD-B821-4417-8556-796CDF1B0DDA}|de02_07_11\\de02_07_11.csproj|solutionrelative:de02_07_11\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\WebTuHoc\\de02_07_11\\de02_07_11\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "de02_07_11\\wwwroot\\css\\site.css",
+              "ToolTip": "D:\\WebTuHoc\\de02_07_11\\de02_07_11\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "de02_07_11\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-07T01:45:21.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\WebTuHoc\\de02_07_11\\de02_07_11\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "de02_07_11\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\WebTuHoc\\de02_07_11\\de02_07_11\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "de02_07_11\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T01:44:59.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MyLayout.cshtml",
+              "DocumentMoniker": "D:\\WebTuHoc\\de02_07_11\\de02_07_11\\Views\\Shared\\MyLayout.cshtml",
+              "RelativeDocumentMoniker": "de02_07_11\\Views\\Shared\\MyLayout.cshtml",
+              "ToolTip": "D:\\WebTuHoc\\de02_07_11\\de02_07_11\\Views\\Shared\\MyLayout.cshtml",
+              "RelativeToolTip": "de02_07_11\\Views\\Shared\\MyLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T01:43:56.908Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

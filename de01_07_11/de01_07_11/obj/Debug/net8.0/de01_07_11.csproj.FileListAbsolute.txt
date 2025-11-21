@@ -228,3 +228,4 @@ D:\WebTuHoc\de01_07_11\de01_07_11\bin\Debug\net8.0\runtimes\win\lib\net7.0\Syste
 D:\WebTuHoc\de01_07_11\de01_07_11\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Windows.Extensions.dll
 D:\WebTuHoc\de01_07_11\de01_07_11\obj\Debug\net8.0\de01_07_11.csproj.AssemblyReference.cache
 D:\WebTuHoc\de01_07_11\de01_07_11\obj\Debug\net8.0\de01_07_11.csproj.Up2Date
+D:\WebTuHoc\de01_07_11\de01_07_11\obj\Debug\net8.0\de01_07_11.sourcelink.json

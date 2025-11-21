@@ -66,9 +66,21 @@ namespace de01_07_11.Controllers
         [HttpPost]
         public IActionResult Create(Student student)
         {
-            student.Id = listStudents.Last<Student>().Id + 1;
-            listStudents.Add(student);
-            return View("Index", listStudents);
+            if(ModelState.IsValid)
+            {
+                student.Id = listStudents.Last<Student>().Id + 1;
+                listStudents.Add(student);
+                return View("Index", listStudents);
+            }
+            ViewBag.AllGenders = Enum.GetValues(typeof(Gender)).Cast<Gender>().ToList();
+            ViewBag.AllBranches = new List<SelectListItem>()
+            {
+                new SelectListItem() { Text = "IT", Value = Branch.IT.ToString() },
+                new SelectListItem() { Text = "BE", Value = Branch.BE.ToString() },
+                new SelectListItem() { Text = "CE", Value = Branch.CE.ToString() },
+                new SelectListItem() { Text = "EE", Value = Branch.EE.ToString() }
+            };
+            return View();
         }
     }
 }
